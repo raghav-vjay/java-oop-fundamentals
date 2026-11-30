@@ -1,14 +1,26 @@
 # Programming I — Java
 
-Three assignments from **ID1018 Programming I** at KTH Royal Institute of Technology (autumn 2025, grade **A**). They go from structured programming to object-oriented design built on interfaces.
+Three assignments that go from structured programming to object-oriented design built on interfaces.
 
-| Assignment | Focus | Key ideas |
+| Course | Term | Type | Tools |
+|---|---|---|---|
+| ID1018 Programming I, KTH | Autumn 2025 | Individual | Java |
+
+## Highlights
+
+- **Refactoring:** `Temperatures1` is one long block of code; `Temperatures2` splits it into reusable methods.
+- **Defensive code:** input is validated and invalid use throws `IllegalArgumentException` / `IllegalStateException`.
+- **Program to an interface:** `NumberSequence` and `Queue` each have an array-based and a linked-node implementation, swapped by changing one line in the test program.
+
+## Contents
+
+| Folder | Assignment | What's implemented |
 |---|---|---|
-| [A1 — Temperatures](a1-temperatures) | Weekly and whole-period min / max / average over a 2D array | `Temperatures1` is one long block of code; `Temperatures2` refactors it into reusable methods (`read`, `print`, `min`, `max`, `sum`) |
-| [A2 — Synonym handler](a2-synonym-handler) | A thesaurus stored in a text file | File I/O (`BufferedReader` / `PrintWriter`), string parsing, `IllegalArgumentException` / `IllegalStateException`, case-insensitive selection sort |
-| [A3 — Abstract data types](a3-abstract-data-types) | `NumberSequence` and `Queue` interfaces | Two implementations of each interface (array-based and linked-node), swappable by changing one line in the test program |
+| [a1-temperatures](a1-temperatures) | A1 — Temperatures | Weekly and whole-period min / max / average over a 2D array; string-handling exercise |
+| [a2-synonym-handler](a2-synonym-handler) | A2 — Synonym handler | Thesaurus stored in a text file: read/write, add/remove lines and synonyms, case-insensitive selection sort |
+| [a3-abstract-data-types](a3-abstract-data-types) | A3 — Abstract data types | `ArrayNumberSequence`, `LinkedNumberSequence`, `ArrayQueue`, `LinkedQueue` |
 
-## Run
+## How to run
 
 ```bash
 cd a3-abstract-data-types
@@ -22,10 +34,11 @@ cd a2-synonym-handler
 javac *.java && java SynonymUser   # reads SynonymData1.txt, writes SynonymData2.txt
 ```
 
-`Temperatures1`/`Temperatures2` read their input from the terminal (see `TemperaturesData.txt` for a sample session).
+`Temperatures1` and `Temperatures2` read their input from the terminal; `TemperaturesData.txt` shows a sample session.
 
-## Notes
+## Notes & credits
 
-- The starting templates, interfaces and test programs (marked *Author: Fadil Galjic*) were provided by the course. The method bodies are my implementations.
+- The starting templates, interfaces, test programs and data files (marked *Author: Fadil Galjic*) were provided by the course. The method bodies are my implementations.
 
-**Author:** Raghav Vijay — BSc Information and Communication Technology, KTH
+---
+*Part of [Raghav Vijay's portfolio](https://github.com/raghav-vjay) · BSc Information and Communication Technology, KTH Royal Institute of Technology*
