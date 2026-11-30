@@ -1,44 +1,41 @@
-# Programming I — Java
+# Java OOP Fundamentals
 
-Three assignments that go from structured programming to object-oriented design built on interfaces.
+**Three Java programs showing clean decomposition, defensive error handling and interface-based design:** a measurement-data processor, a file-backed thesaurus, and abstract data types that each have two interchangeable implementations.
 
-| Course | Term | Type | Tools |
-|---|---|---|---|
-| ID1018 Programming I, KTH | Autumn 2025 | Individual | Java |
+`Java` · `object-oriented design` · `interfaces` · `file I/O` · `exception handling` · `refactoring`
 
 ## Highlights
 
-- **Refactoring:** `Temperatures1` is one long block of code; `Temperatures2` splits it into reusable methods.
-- **Defensive code:** input is validated and invalid use throws `IllegalArgumentException` / `IllegalStateException`.
-- **Program to an interface:** `NumberSequence` and `Queue` each have an array-based and a linked-node implementation, swapped by changing one line in the test program.
+- **Program to an interface:** `NumberSequence` and `Queue` each have an **array-based** and a **linked-node** implementation; the test program swaps between them by changing one line.
+- **Refactoring:** the temperature processor is written once as one long block of code (`Temperatures1`), then refactored into small reusable methods (`Temperatures2`).
+- **Defensive APIs:** invalid input and misuse throw `IllegalArgumentException` / `IllegalStateException` with clear messages.
+- **File-backed data:** the synonym handler reads, edits, sorts (case-insensitive selection sort) and writes a text-based thesaurus.
 
-## Contents
+## Projects
 
-| Folder | Assignment | What's implemented |
+| Folder | Program | Key ideas |
 |---|---|---|
-| [a1-temperatures](a1-temperatures) | A1 — Temperatures | Weekly and whole-period min / max / average over a 2D array; string-handling exercise |
-| [a2-synonym-handler](a2-synonym-handler) | A2 — Synonym handler | Thesaurus stored in a text file: read/write, add/remove lines and synonyms, case-insensitive selection sort |
-| [a3-abstract-data-types](a3-abstract-data-types) | A3 — Abstract data types | `ArrayNumberSequence`, `LinkedNumberSequence`, `ArrayQueue`, `LinkedQueue` |
+| [abstract-data-types](abstract-data-types) | Number sequence and queue ADTs | Interfaces; array vs linked implementations |
+| [synonym-handler](synonym-handler) | Thesaurus manager | File I/O, string parsing, exceptions, sorting |
+| [temperature-statistics](temperature-statistics) | Weekly temperature statistics | 2D arrays; refactoring into methods |
 
-## How to run
+## Getting started
 
 ```bash
-cd a3-abstract-data-types
+cd abstract-data-types
 javac *.java
 java NumberSequenceTest      # expected output: NumberSequenceTestData.txt
 java QueueTest
 ```
 
 ```bash
-cd a2-synonym-handler
+cd synonym-handler
 javac *.java && java SynonymUser   # reads SynonymData1.txt, writes SynonymData2.txt
 ```
 
-`Temperatures1` and `Temperatures2` read their input from the terminal; `TemperaturesData.txt` shows a sample session.
+## Background
 
-## Notes & credits
-
-- The starting templates, interfaces, test programs and data files (marked *Author: Fadil Galjic*) were provided by the course. The method bodies are my implementations.
+Built during **ID1018 Programming I** at KTH Royal Institute of Technology (autumn 2025). The starting templates, interfaces, test programs and data files (marked *Author: Fadil Galjic*) came from the course; the method implementations are my own.
 
 ---
-*Part of [Raghav Vijay's portfolio](https://github.com/raghav-vjay) · BSc Information and Communication Technology, KTH Royal Institute of Technology*
+*Raghav Vijay · BSc Information and Communication Technology, KTH · [github.com/raghav-vjay](https://github.com/raghav-vjay)*
