@@ -1,8 +1,8 @@
 # Java OOP Fundamentals
 
-**Three small Java programs about writing code that's easy to change: clear methods, sensible errors, and interfaces that let you swap one implementation for another.**
+Three small Java programs about writing code that is easy to change: small methods, clear error handling, and interfaces that let you swap one implementation for another.
 
-These were my first serious Java projects. The ideas are basic, but they're the ones that matter in any larger codebase: break code into small methods, fail loudly on bad input, and depend on an interface rather than a specific class.
+These were my first proper Java projects. The ideas are basic, and I've used them in every larger project since: split code into small methods, stop with a clear error on bad input, and program against an interface instead of a specific class.
 
 `Java` · `object-oriented design` · `interfaces` · `file I/O` · `exception handling` · `refactoring`
 
@@ -10,7 +10,7 @@ These were my first serious Java projects. The ideas are basic, but they're the 
 
 | Folder | Program | What it practises |
 |---|---|---|
-| [abstract-data-types](abstract-data-types) | A number sequence and a queue, each with an **array** and a **linked** implementation | Interfaces, encapsulation, two data layouts behind one API |
+| [abstract-data-types](abstract-data-types) | A number sequence and a queue, each with an array and a linked implementation | Interfaces, encapsulation, two data layouts behind one API |
 | [synonym-handler](synonym-handler) | A small thesaurus stored in a text file: look up, add, remove and sort synonyms | File I/O, string parsing, exceptions, sorting |
 | [temperature-statistics](temperature-statistics) | Weekly min, max and average temperatures | 2D arrays and refactoring a long `main` into methods |
 
@@ -136,11 +136,11 @@ the least, greatest and average temperature - whole period
 
 | Skill | Where to look |
 |---|---|
-| **Designing against interfaces** | `NumberSequence` and `Queue`, each with two implementations |
-| **Linked structures by hand** | `LinkedNumberSequence`, `LinkedQueue` (private `Node` classes) |
-| **Defensive programming** | Input checks and exceptions in `abstract-data-types` and `synonym-handler` |
-| **File I/O and parsing** | `SynonymHandler.readSynonymData` / `writeSynonymData` |
-| **Refactoring** | `Temperatures1` → `Temperatures2` |
+| Designing against interfaces | `NumberSequence` and `Queue`, each with two implementations |
+| Linked structures by hand | `LinkedNumberSequence`, `LinkedQueue` (private `Node` classes) |
+| Defensive programming | Input checks and exceptions in `abstract-data-types` and `synonym-handler` |
+| File I/O and parsing | `SynonymHandler.readSynonymData` / `writeSynonymData` |
+| Refactoring | `Temperatures1` → `Temperatures2` |
 
 ## Getting started
 
@@ -163,7 +163,7 @@ javac *.java && java Temperatures2   # then type the numbers when asked
 
 ## Background
 
-I built these during **ID1018 Programming I** at KTH Royal Institute of Technology (autumn 2025). The starting templates, interfaces, test programs and data files (marked *Author: Fadil Galjic*) came from the course; the method implementations are mine.
+I built these during ID1018 Programming I at KTH Royal Institute of Technology (autumn 2025). The starting templates, interfaces, test programs and data files (marked *Author: Fadil Galjic*) came from the course; the method implementations are mine.
 
 ---
 *Raghav Vijay · BSc Information and Communication Technology, KTH · [github.com/raghav-vjay](https://github.com/raghav-vjay)*
